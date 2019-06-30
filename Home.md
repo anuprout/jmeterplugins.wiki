@@ -1,4 +1,4 @@
 Welcome to the jmeterplugins wiki!
 
 **AzureMonitorBackendListener:**
-![AzureMonitorBackendListener - screen shot](C:\Users\achand28\Pictures\AzureMonitorBackendListener.png)
+![AzureMonitorBackendListener - screen shot](https://photos.google.com/photo/AF1QipOQ5FcQFvzeyjxZvZyiU50PD_GROBcd9bjOJVz8)
